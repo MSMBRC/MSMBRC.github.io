@@ -12,12 +12,12 @@
 <link rel="manifest" href="/site.webmanifest" />
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,100..900;1,9..144,100..900&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
 <style>
   :root {
-    --font-display: 'Fraunces', Georgia, serif;
-    --font-body: 'Fraunces', Georgia, serif;
-    --font-mono: 'Fraunces', ui-monospace, monospace;
+    --font-display: 'Inter Tight', Georgia, serif;
+    --font-body: 'Inter Tight', Georgia, serif;
+    --font-mono: 'Inter Tight', ui-monospace, monospace;
     --max-width: 500px;
     --gutter: clamp(12px, 4vw, 16px);
     --nav-h: 84px;
@@ -76,13 +76,9 @@
     display: flex; align-items: flex-start; justify-content: space-between; gap: 16px;
     font-family: var(--font-display); font-weight: 500; font-size: 16px;
   }
-  .topnav .logo { display: flex; flex-direction: column; gap: 4px; }
-  .topnav .logo a { font-weight: 500; }
+  .topnav .logo { display: flex; align-self: center; }
+  .topnav .logo a { font-weight: 900; font-size: 22px; }
   .topnav .logo a:hover { opacity: 0.8; }
-  .topnav .logo .tagline {
-    font-family: var(--font-body); font-weight: 400; font-size: 13px;
-    color: var(--text-secondary); letter-spacing: -0.005em;
-  }
   .topnav .theme-toggle, .topnav .view-toggle { flex-shrink: 0; }
   .topnav .nav-actions { display: flex; align-items: center; gap: 8px; align-self: center; }
 
@@ -215,7 +211,6 @@
 <nav class="topnav">
   <span class="logo">
     <a href="{{ "/" | relURL }}">{{ .Site.Title }}</a>
-    <span class="tagline">{{ .Site.Params.description }}</span>
   </span>
   <span class="nav-actions">
     {{ if .IsHome }}
