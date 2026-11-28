@@ -2,6 +2,12 @@
   {{ $posts := where site.RegularPages "Type" "posts" }}
   {{ $paginator := .Paginate $posts }}
 
+  {{ if eq $paginator.PageNumber 1 }}
+  <section class="hero">
+    <h1 class="hero-title">Let's get back to drawing</h1>
+  </section>
+  {{ end }}
+
   <ul class="article-list">
   {{ range $paginator.Pages }}
     <li class="article-item">
